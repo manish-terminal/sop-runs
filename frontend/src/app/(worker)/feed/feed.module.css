@@ -1,0 +1,97 @@
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: var(--space-1);
+}
+
+.date {
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: var(--space-8);
+}
+
+.feedList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.runCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-fast);
+  text-decoration: none;
+  color: inherit;
+}
+
+.runCard:active {
+  transform: scale(0.98);
+  background-color: var(--surface-alt);
+}
+
+.runTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.runDetail {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.runStatus {
+  display: flex;
+  align-items: center;
+}
+
+.statusCompleted {
+  color: var(--success);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.statusPending {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.progressRing {
+  width: 36px;
+  height: 36px;
+  border: 3px solid #eff6ff;
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+}
+
+.emptyState {
+  text-align: center;
+  padding: var(--space-12) var(--space-6);
+  color: var(--text-muted);
+}
+
+.emptyIcon {
+  font-size: 3rem;
+  margin-bottom: var(--space-4);
+}
+
+.emptyState h2 {
+  color: var(--text-primary);
+  margin-bottom: var(--space-2);
+}

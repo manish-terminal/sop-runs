@@ -1,0 +1,102 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-8);
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.complianceBadge {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: var(--space-3) var(--space-6);
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  box-shadow: var(--shadow-sm);
+}
+
+.complianceLabel {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.complianceValue {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-6);
+}
+
+.statLabel {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-2);
+}
+
+.statValue {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.cardTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: var(--space-8);
+}
+
+.chartPlaceholder {
+  height: 240px;
+  display: flex;
+  flex-direction: column;
+}
+
+.mockChart {
+  flex-grow: 1;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: var(--space-2);
+}
+
+.chartBar {
+  flex: 1;
+  background-color: var(--primary);
+  border-radius: 4px 4px 0 0;
+  transition: var(--transition-normal);
+}
+
+.chartBar:hover {
+  opacity: 1 !important;
+}
+
+.chartLabels {
+  display: flex;
+  justify-content: space-between;
+  padding-top: var(--space-3);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+@media (max-width: 1024px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
